@@ -1,0 +1,42 @@
+{
+  "BIL": {
+    "max_order": {
+      "date": "2025-11-03",
+      "asset": "BIL",
+      "pretrade_nav": 832574.2016373809,
+      "signed_order_usd": 266886.94411580573,
+      "absolute_order_usd": 266886.94411580573,
+      "close_times_volume_usd": 1639398537.878418,
+      "fraction_daily_dollar_volume": 0.00016279564605516244
+    },
+    "max_fraction": {
+      "date": "2021-07-01",
+      "asset": "BIL",
+      "pretrade_nav": 278212.29586335865,
+      "signed_order_usd": -81705.36788603567,
+      "absolute_order_usd": 81705.36788603567,
+      "close_times_volume_usd": 53424321.96044922,
+      "fraction_daily_dollar_volume": 0.0015293664924100172
+    }
+  },
+  "TQQQ": {
+    "max_order": {
+      "date": "2025-11-03",
+      "asset": "TQQQ",
+      "pretrade_nav": 832574.2016373809,
+      "signed_order_usd": -267153.96457014885,
+      "absolute_order_usd": 267153.96457014885,
+      "close_times_volume_usd": 4945657667.2439575,
+      "fraction_daily_dollar_volume": 5.401788448471898e-05
+    },
+    "max_fraction": {
+      "date": "2018-01-02",
+      "asset": "TQQQ",
+      "pretrade_nav": 100000.0,
+      "signed_order_usd": 99950.02498750626,
+      "absolute_order_usd": 99950.02498750626,
+      "close_times_volume_usd": 557444247.164154,
+      "fraction_daily_dollar_volume": 0.0001793004869921518
+    }
+  }
+}

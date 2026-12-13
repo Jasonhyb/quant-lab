@@ -1,0 +1,18 @@
+{
+  "gates": {
+    "sta40": {
+      "lower_positive": false,
+      "high_cost": false,
+      "vol": true,
+      "es": true
+    },
+    "vol40": {
+      "lower_positive": false,
+      "high_cost": false,
+      "vol": false,
+      "es": false
+    }
+  },
+  "strong": false,
+  "priority": "BgoldM"
+}

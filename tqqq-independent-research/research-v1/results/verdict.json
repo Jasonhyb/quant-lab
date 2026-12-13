@@ -1,0 +1,14 @@
+{
+  "winner": "V21_40",
+  "gates": {
+    "development_drawdown": true,
+    "holdout_drawdown": false,
+    "beats_QQQ_5bp": true,
+    "beats_QQQ_25bp": true,
+    "positive_lower_bound_QQQ": false,
+    "beats_MATCH_5bp": false,
+    "beats_MATCH_25bp": false,
+    "positive_lower_bound_MATCH": false
+  },
+  "promote": false
+}

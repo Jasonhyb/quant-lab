@@ -1,0 +1,22 @@
+attempt,url,result
+ofr,https://data.financialresearch.gov/v1/series/timeseries?mnemonic=FRED-DFF&start_date=1999-01-01&end_date=2025-12-31,400
+ny,https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=1999-01-01&endDate=2025-12-31,"200, starts 2000-07-03"
+h15,https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=40afb80a445c5903ca2c4888e40f3f1f&lastObs=&from=01/01/1999&to=12/31/2025&filetype=csv&label=include&layout=seriescolumn,200 empty
+fred-alt,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,503
+fredtxt,https://fred.stlouisfed.org/data/DFF.txt,503
+nasdaq,https://data.nasdaq.com/api/v3/datasets/FRED/DFF.csv?start_date=1999-01-01&end_date=2025-12-31,403
+ddp,https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&filetype=csv&label=include&layout=seriescolumn&from=01/01/1999&to=07/10/2000,200 empty
+dbnomics,https://api.db.nomics.world/v22/series/FRED/DFF?observations=1,404
+dataset,https://raw.githubusercontent.com/datasets/fed-funds-rate/master/data/daily.csv,404
+dataset2,https://raw.githubusercontent.com/datasets/fed-funds-rate/master/data/fed-funds-rate.csv,404
+fedzip,https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&filetype=csv&label=include&layout=seriescolumn&lastobs=20,200 empty
+alfred,https://alfred.stlouisfed.org/graph/alfredgraph.csv?bgcolor=%23ebf3fb&chart_type=line&drp=0&cosd=1999-01-01&coed=2025-12-31&id=DFF&vintage_date=2026-01-01,503
+zip,https://www.federalreserve.gov/releases/h15/data/h15.zip,404
+csv,https://datahub.io/core/interest-rates-us/r/fed-funds.csv,404
+mirror,https://raw.githubusercontent.com/datasets/interest-rates-us/master/data/fed-funds.csv,404
+rates,https://data.financialresearch.gov/v1/metadata/query?query=effective%20federal%20funds%20rate,400
+irx,https://query2.finance.yahoo.com/v8/finance/chart/%5EIRX?period1=915148800&period2=963273600&interval=1d,200 early T-bill proxy
+QQQ,https://query2.finance.yahoo.com/v8/finance/chart/QQQ?period1=915148800&period2=1767225600&interval=1d&events=div%2Csplits,200
+TQQQ,https://query2.finance.yahoo.com/v8/finance/chart/TQQQ?period1=915148800&period2=1767225600&interval=1d&events=div%2Csplits,200
+FRED DFF,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=1999-01-01&coed=2025-12-31,503 on both attempts
+initial sandbox,https://query2.finance.yahoo.com,proxy unreachable before external network permission

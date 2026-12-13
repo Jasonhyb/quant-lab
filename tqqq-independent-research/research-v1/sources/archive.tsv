@@ -1,0 +1,17 @@
+file	size	sha256	saved_utc	requested_url
+tqqq.raw	339053	20cf9c81e0cb74b5a5b734b7bf6ed23e21a90cca6de1dc74ff09c76fbf5b97ec	2026-12-11T08:47:20.184581+00:00	https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq
+tqqq_nav.raw	414362	445bb4e2d24f98835f3441fa7414c3815870402ba05ffd6da4427d696a9b43e7	2026-12-11T08:47:20.512588+00:00	https://accounts.profunds.com/etfdata/ByFund/TQQQ-historical_nav.csv
+bil.raw	249393	28a8096be65a822081308bea2e615bab1424e80b5d543e101fee6d4b4432b11a	2026-12-11T08:47:19.756572+00:00	https://www.ssga.com/us/en/intermediary/etfs/spdr-bloomberg-1-3-month-t-bill-etf-bil
+qqq.raw	189716	07bfd40cbde9701f13b05686de43fd92d67f1895a3454f4b992e403fe0dd3da1	2026-12-11T08:47:19.912575+00:00	https://www.invesco.com/qqq-etf/en/about.html
+sec.raw	49628	a43e942002ac7281831981893acd1cc253fb357ca11214ed88f0a57ad12c288f	2026-12-11T08:47:19.374744+00:00	https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-3
+tqqq_years.raw	1280756	4881d9c289ae781847894f2ec15bb2f88b4b0a144eaaaec9ef363fc2af275fb1	2026-12-11T08:47:19.000556+00:00	https://www.proshares.com/globalassets/proshares/fact-sheet/prosharesfactsheettqqq.pdf
+bil_sheet.raw	126129	78502b312a73942fcb24e412624c176e6e910165e24dec3d43c78d1bcca28d7c	2026-12-11T08:47:18.480545+00:00	https://www.ssga.com/library-content/products/factsheets/etfs/us/factsheet-us-en-bil.pdf
+theory.raw	55855	95d4745e5247c01f5d91b8e3bc07ae29281414173e2316edbddc19bb93ee7ce5	2026-12-11T08:47:18.459491+00:00	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1404708
+comparison.raw	567601	83d0dacd49c55af6719ae3037af594c3e0f7e86bf48480fb7084bf9964e0866b	2026-12-11T08:48:06.049530+00:00	https://totalrealreturns.com/n/TQQQ,QQQ,BIL
+prospectus.raw	17122	71bc384db5997accfe82e1abd7b516b097327c96f97c0c098dcfd85282742a2d	2026-12-11T08:48:04.579735+00:00	https://www.proshares.com/regulatory-document-viewer-page?ticker=TQQQ&document-label=summary-prospectus
+navref.raw	424	7926774ad192e591fb0e74579a45f6bf29fa84e3f4f80d69534985f43642020e	2026-12-11T08:48:05.062472+00:00	https://www.proshares.com/api/distributionsummary/?fund=TQQQ&year=2022
+navref23.raw	1683	266f182c5a20f77258e9bf27dcd08365bd64198781d44ddb1ed1f75c6cfb946a	2026-12-11T08:48:04.890273+00:00	https://www.proshares.com/api/distributionsummary/?fund=TQQQ&year=2023
+finra.raw	98427	ad778f4254b84057bca59fce6ec69b0bf5d2709deb02b5ab607ae97eae88f39f	2026-12-11T08:48:05.460286+00:00	https://www.finra.org/rules-guidance/notices/09-31
+nasdaq_cross.raw	61080	85a2284f7b03f4ab8a5dcaec852e469c8723e9e35c7cb5dca9e97a8e2750d284	2026-12-11T08:49:19.483051+00:00	https://www.nasdaqtrader.com/Trader.aspx?id=OpenClose
+nyse_auctions.raw	335463	866f7d76965016f1ba8841a6363544ff9ed705a6ceb331fda070a91c66d1375c	2026-12-11T08:49:19.327048+00:00	https://www.nyse.com/trade/trading-information
+summary.pdf	297540	b8037fff8b81ad66a74be624378f5613b4e8a1c1e8e389540a8acee466336875	2026-12-11T08:48:20.589827+00:00	https://www.proshares.com/globalassets/proshares/prospectuses/tqqq_summary_prospectus.pdf

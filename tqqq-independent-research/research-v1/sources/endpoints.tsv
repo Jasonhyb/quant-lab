@@ -1,0 +1,17 @@
+file	requested_url
+tqqq.raw	https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq
+tqqq_nav.raw	https://accounts.profunds.com/etfdata/ByFund/TQQQ-historical_nav.csv
+bil.raw	https://www.ssga.com/us/en/intermediary/etfs/spdr-bloomberg-1-3-month-t-bill-etf-bil
+qqq.raw	https://www.invesco.com/qqq-etf/en/about.html
+sec.raw	https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-3
+tqqq_years.raw	https://www.proshares.com/globalassets/proshares/fact-sheet/prosharesfactsheettqqq.pdf
+bil_sheet.raw	https://www.ssga.com/library-content/products/factsheets/etfs/us/factsheet-us-en-bil.pdf
+theory.raw	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1404708
+comparison.raw	https://totalrealreturns.com/n/TQQQ,QQQ,BIL
+prospectus.raw	https://www.proshares.com/regulatory-document-viewer-page?ticker=TQQQ&document-label=summary-prospectus
+navref.raw	https://www.proshares.com/api/distributionsummary/?fund=TQQQ&year=2022
+navref23.raw	https://www.proshares.com/api/distributionsummary/?fund=TQQQ&year=2023
+finra.raw	https://www.finra.org/rules-guidance/notices/09-31
+nasdaq_cross.raw	https://www.nasdaqtrader.com/Trader.aspx?id=OpenClose
+nyse_auctions.raw	https://www.nyse.com/trade/trading-information
+summary.pdf	https://www.proshares.com/globalassets/proshares/prospectuses/tqqq_summary_prospectus.pdf

@@ -1,0 +1,15 @@
+{
+  "start": "2011-01-03",
+  "end": "2025-12-31",
+  "sessions": 3772,
+  "order_rows": 180,
+  "fee_bps": 5.0,
+  "max_absolute_error": {
+    "ret": 5.412337245047638e-16,
+    "turn": 7.771561172376096e-16,
+    "w": 4.440892098500626e-16,
+    "nav_relative": 7.793765632868599e-14
+  },
+  "tolerance": 1e-09,
+  "passed": true
+}

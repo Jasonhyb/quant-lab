@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+delivery/
+data/raw/
+data/prices*.csv
+data/action_audit.csv
+data/qqq_reconciled_events.csv
+results/**/*_returns.csv
+results/*_returns.csv
+results/**/selected_path.csv
+results/**/selected_target.csv
+results/selected_path.csv
+results/selected_target.csv
+results/execution_sharedollar_paths.csv

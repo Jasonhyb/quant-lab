@@ -1,0 +1,20 @@
+:root{font-family:Inter,"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;color:#183038;background:#f9faf8;line-height:1.8}
+body{max-width:950px;margin:auto;padding:3.2rem 5vw 6rem;overflow-wrap:break-word}
+header{border-top:5px solid #14685b}
+h1{font-size:clamp(1.75rem,4vw,2.55rem);line-height:1.4;letter-spacing:-.03em}
+h2{margin:2.6rem 0 1.2rem;padding-top:1.25rem;border-top:1px solid #aabfbc;line-height:1.42;color:#0d5954;font-size:1.48rem}
+h3{margin-top:1.8rem;line-height:1.45;font-size:1.16rem}
+#TOC{border-left:3px solid #14685b;padding:.2rem 1.1rem;background:#edf3ef}
+#TOC ul{padding-left:1.25em}
+#TOC>ul{columns:2;column-gap:2rem;line-height:1.55}
+#TOC li{break-inside:avoid}
+a{color:#115f60;text-decoration-thickness:1px;text-underline-offset:4px}
+p,li{margin:.8rem 0}
+table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums;line-height:1.6}
+td,th{padding:.62em .72em;border-bottom:1px solid #cfdbda;vertical-align:top}
+td:not(:first-child){font-variant-numeric:tabular-nums}
+th{background:#19464a;color:white;text-align:left}
+tbody tr:nth-child(even){background:#eaf2ef}
+figure{margin:1rem 0}img{width:100%;height:auto}figcaption{font-size:.9rem;color:#385a62}
+@media(max-width:740px){body{padding:1.5rem 5vw}table{display:block;overflow:auto}th{min-width:5em}td:first-child{min-width:8em}td{min-width:6em}#TOC>ul{columns:1}}
+@media print{body{padding:0;background:white;font-size:10pt}h2,h3{break-after:avoid}figure,tr{break-inside:avoid}a{color:inherit}#TOC{display:none}}

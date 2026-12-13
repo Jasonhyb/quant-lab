@@ -1,0 +1,64 @@
+{
+  "winner": "V21_40",
+  "selection_matches": true,
+  "full_orders": 180,
+  "full_order_schedule_matches": true,
+  "max_abs_weight_error": 3.6637359812630166e-15,
+  "development_independent": {
+    "T126": {
+      "net_wealth": 5.966409391742505,
+      "drawdown": 0.647720257802175,
+      "qualified": false
+    },
+    "T200": {
+      "net_wealth": 5.866073370541465,
+      "drawdown": 0.647720257802175,
+      "qualified": false
+    },
+    "T252": {
+      "net_wealth": 4.767987318815707,
+      "drawdown": 0.6477202578021751,
+      "qualified": false
+    },
+    "V21_25": {
+      "net_wealth": 5.507890402714119,
+      "drawdown": 0.2927721689961438,
+      "qualified": true
+    },
+    "V63_25": {
+      "net_wealth": 4.999999412591113,
+      "drawdown": 0.2786569711603212,
+      "qualified": true
+    },
+    "V21_40": {
+      "net_wealth": 9.385171732464071,
+      "drawdown": 0.4314733265141236,
+      "qualified": true
+    },
+    "V63_40": {
+      "net_wealth": 9.212745703299644,
+      "drawdown": 0.4253272817052208,
+      "qualified": true
+    },
+    "C126_21": {
+      "net_wealth": 4.981915755945398,
+      "drawdown": 0.61314108922858,
+      "qualified": false
+    },
+    "C126_63": {
+      "net_wealth": 5.191598082966233,
+      "drawdown": 0.5977232005792992,
+      "qualified": false
+    },
+    "C200_21": {
+      "net_wealth": 4.969135133185963,
+      "drawdown": 0.6131410892285798,
+      "qualified": false
+    },
+    "C200_63": {
+      "net_wealth": 5.443621746227348,
+      "drawdown": 0.5977232005792992,
+      "qualified": false
+    }
+  }
+}
